@@ -1,5 +1,5 @@
 {
-  "guncellendi": "2026-11-29T09:31:11.320045+00:00",
+  "guncellendi": "2026-11-29T18:17:38.843484+00:00",
   "turler": {
     "tur1": {
       "lig": "tur1",
@@ -65,6 +65,34 @@
               "puan": 25
             },
             {
+              "id": "436",
+              "ad": "Fenerbahce",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 7,
+              "beraberlik": null,
+              "maglubiyet": 4,
+              "atilanGol": 34,
+              "yenenGol": 12,
+              "puan": 23
+            },
+            {
+              "id": "7914",
+              "ad": "Istanbul Basaksehir",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 7,
+              "beraberlik": null,
+              "maglubiyet": 4,
+              "atilanGol": 28,
+              "yenenGol": 20,
+              "puan": 23
+            },
+            {
               "id": "6870",
               "ad": "Kasimpasa",
               "kisaAd": "?",
@@ -79,46 +107,18 @@
               "puan": 23
             },
             {
-              "id": "436",
-              "ad": "Fenerbahce",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 6,
-              "beraberlik": null,
-              "maglubiyet": 4,
-              "atilanGol": 31,
-              "yenenGol": 12,
-              "puan": 20
-            },
-            {
-              "id": "7914",
-              "ad": "Istanbul Basaksehir",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 6,
-              "beraberlik": null,
-              "maglubiyet": 4,
-              "atilanGol": 23,
-              "yenenGol": 19,
-              "puan": 20
-            },
-            {
               "id": "995",
               "ad": "Kocaelispor",
               "kisaAd": "?",
               "logo": null,
               "sira": null,
               "oynanmis": null,
-              "galibiyet": 6,
+              "galibiyet": 7,
               "beraberlik": null,
               "maglubiyet": 4,
-              "atilanGol": 15,
+              "atilanGol": 16,
               "yenenGol": 11,
-              "puan": 20
+              "puan": 23
             },
             {
               "id": "7656",
@@ -157,24 +157,10 @@
               "oynanmis": null,
               "galibiyet": 5,
               "beraberlik": null,
-              "maglubiyet": 6,
+              "maglubiyet": 7,
               "atilanGol": 23,
-              "yenenGol": 25,
+              "yenenGol": 26,
               "puan": 16
-            },
-            {
-              "id": "19267",
-              "ad": "Erzurum BB",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 4,
-              "beraberlik": null,
-              "maglubiyet": 6,
-              "atilanGol": 10,
-              "yenenGol": 18,
-              "puan": 14
             },
             {
               "id": "996",
@@ -188,6 +174,20 @@
               "maglubiyet": 7,
               "atilanGol": 14,
               "yenenGol": 24,
+              "puan": 14
+            },
+            {
+              "id": "19267",
+              "ad": "Erzurum BB",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 4,
+              "beraberlik": null,
+              "maglubiyet": 7,
+              "atilanGol": 10,
+              "yenenGol": 21,
               "puan": 14
             },
             {
@@ -255,15 +255,15 @@
               "oynanmis": null,
               "galibiyet": 1,
               "beraberlik": null,
-              "maglubiyet": 11,
-              "atilanGol": 3,
-              "yenenGol": 31,
+              "maglubiyet": 12,
+              "atilanGol": 4,
+              "yenenGol": 36,
               "puan": 3
             }
           ]
         }
       ],
-      "guncellendi": "2026-11-29T09:31:11.141706+00:00"
+      "guncellendi": "2026-11-29T18:17:38.668121+00:00"
     },
     "ucl": {
       "lig": "ucl",
@@ -779,7 +779,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-11-29T09:31:11.212657+00:00"
+      "guncellendi": "2026-11-29T18:17:38.741282+00:00"
     },
     "uel": {
       "lig": "uel",
@@ -1295,7 +1295,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-11-29T09:31:11.273981+00:00"
+      "guncellendi": "2026-11-29T18:17:38.789964+00:00"
     },
     "uclconf": {
       "lig": "uclconf",
@@ -1811,7 +1811,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-11-29T09:31:11.319774+00:00"
+      "guncellendi": "2026-11-29T18:17:38.843173+00:00"
     }
   }
 }
