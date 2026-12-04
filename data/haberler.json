@@ -1,6 +1,6 @@
 {
   "toplam": 1,
-  "guncellendi": "2026-12-03T11:28:56.449903+00:00",
+  "guncellendi": "2026-12-04T07:23:52.304112+00:00",
   "haberler": [
     {
       "baslik": "Fenerbahçe'de Dzeko ve Tadic için neden veda töreni düzenlenmedi? İşte o flaş gerçek",
@@ -14,7 +14,7 @@
       ],
       "kategori": "genel",
       "transferDurumu": "",
-      "guncellendi": "2026-12-03T11:28:42.268358+00:00",
+      "guncellendi": "2026-12-04T07:23:15.302575+00:00",
       "kaynaklar": [
         "Fotomaç Ana Sayfa",
         "Fotomaç Transfer",
@@ -26,6 +26,6 @@
     }
   ],
   "hatalar": {
-    "Sporx": "HTTP 404"
+    "Sporx": "HTTPSConnectionPool(host='m.sporx.com', port=443): Read timed out. (read timeout=20)"
   }
 }
