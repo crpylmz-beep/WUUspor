@@ -1,5 +1,5 @@
 {
-  "guncellendi": "2026-12-04T16:19:05.379050+00:00",
+  "guncellendi": "2026-12-04T23:23:55.679219+00:00",
   "turler": {
     "tur1": {
       "lig": "tur1",
@@ -15,12 +15,12 @@
               "logo": null,
               "sira": null,
               "oynanmis": null,
-              "galibiyet": 10,
+              "galibiyet": 11,
               "beraberlik": null,
               "maglubiyet": 1,
-              "atilanGol": 30,
-              "yenenGol": 17,
-              "puan": 32
+              "atilanGol": 33,
+              "yenenGol": 19,
+              "puan": 35
             },
             {
               "id": "997",
@@ -129,9 +129,9 @@
               "oynanmis": null,
               "galibiyet": 6,
               "beraberlik": null,
-              "maglubiyet": 5,
-              "atilanGol": 18,
-              "yenenGol": 18,
+              "maglubiyet": 6,
+              "atilanGol": 20,
+              "yenenGol": 21,
               "puan": 20
             },
             {
@@ -263,7 +263,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-04T16:19:05.167406+00:00"
+      "guncellendi": "2026-12-04T23:23:55.298106+00:00"
     },
     "ucl": {
       "lig": "ucl",
@@ -779,7 +779,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-04T16:19:05.250030+00:00"
+      "guncellendi": "2026-12-04T23:23:55.426790+00:00"
     },
     "uel": {
       "lig": "uel",
@@ -1295,7 +1295,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-04T16:19:05.310222+00:00"
+      "guncellendi": "2026-12-04T23:23:55.553467+00:00"
     },
     "uclconf": {
       "lig": "uclconf",
@@ -1811,7 +1811,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-04T16:19:05.378940+00:00"
+      "guncellendi": "2026-12-04T23:23:55.678989+00:00"
     }
   }
 }
