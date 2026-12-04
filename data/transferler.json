@@ -1,8 +1,8 @@
 {
   "toplam": 0,
-  "guncellendi": "2026-12-04T07:23:52.304606+00:00",
+  "guncellendi": "2026-12-04T16:19:22.663526+00:00",
   "transferler": [],
   "hatalar": {
-    "Sporx": "HTTPSConnectionPool(host='m.sporx.com', port=443): Read timed out. (read timeout=20)"
+    "Sporx": "HTTP 404"
   }
 }
