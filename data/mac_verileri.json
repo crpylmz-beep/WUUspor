@@ -1,7 +1,7 @@
 {
   "toplam": 3,
-  "canli": 0,
-  "guncellendi": "2026-12-05T04:39:24.695906+00:00",
+  "canli": 1,
+  "guncellendi": "2026-12-05T13:48:58.732205+00:00",
   "maclar": [
     {
       "id": "401888234",
@@ -30,7 +30,7 @@
       "dakika": "0'",
       "canli": false,
       "durumKisaDetay": "Scheduled",
-      "guncellendi": "2026-12-05T04:39:24.579817+00:00"
+      "guncellendi": "2026-12-05T13:48:58.418934+00:00"
     },
     {
       "id": "401888232",
@@ -43,7 +43,7 @@
         "ad": "Konyaspor",
         "kisaAd": "?",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7648.png",
-        "puan": 0,
+        "puan": 2,
         "homeAway": "home"
       },
       "deplasman": {
@@ -54,12 +54,12 @@
         "puan": 0,
         "homeAway": "away"
       },
-      "skorEv": 0,
+      "skorEv": 2,
       "skorDep": 0,
-      "dakika": "0'",
+      "dakika": "90'+6'",
       "canli": false,
-      "durumKisaDetay": "Scheduled",
-      "guncellendi": "2026-12-05T04:39:24.579790+00:00"
+      "durumKisaDetay": "FT",
+      "guncellendi": "2026-12-05T13:48:58.418895+00:00"
     },
     {
       "id": "401888365",
@@ -80,15 +80,15 @@
         "ad": "Alanyaspor",
         "kisaAd": "?",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/9078.png",
-        "puan": 0,
+        "puan": 1,
         "homeAway": "away"
       },
       "skorEv": 0,
-      "skorDep": 0,
-      "dakika": "0'",
-      "canli": false,
-      "durumKisaDetay": "Scheduled",
-      "guncellendi": "2026-12-05T04:39:24.579810+00:00"
+      "skorDep": 1,
+      "dakika": "45'+2'",
+      "canli": true,
+      "durumKisaDetay": "HT",
+      "guncellendi": "2026-12-05T13:48:58.418927+00:00"
     }
   ]
 }

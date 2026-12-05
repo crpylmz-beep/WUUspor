@@ -1,5 +1,5 @@
 {
-  "guncellendi": "2026-12-05T04:39:25.159466+00:00",
+  "guncellendi": "2026-12-05T13:48:59.306970+00:00",
   "turler": {
     "tur1": {
       "lig": "tur1",
@@ -163,6 +163,20 @@
               "puan": 16
             },
             {
+              "id": "7648",
+              "ad": "Konyaspor",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 4,
+              "beraberlik": null,
+              "maglubiyet": 8,
+              "atilanGol": 12,
+              "yenenGol": 19,
+              "puan": 14
+            },
+            {
               "id": "996",
               "ad": "Genclerbirligi",
               "kisaAd": "?",
@@ -205,20 +219,6 @@
               "puan": 12
             },
             {
-              "id": "7648",
-              "ad": "Konyaspor",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 3,
-              "beraberlik": null,
-              "maglubiyet": 8,
-              "atilanGol": 10,
-              "yenenGol": 19,
-              "puan": 11
-            },
-            {
               "id": "11429",
               "ad": "Samsunspor",
               "kisaAd": "?",
@@ -241,9 +241,9 @@
               "oynanmis": null,
               "galibiyet": 2,
               "beraberlik": null,
-              "maglubiyet": 9,
+              "maglubiyet": 10,
               "atilanGol": 10,
-              "yenenGol": 22,
+              "yenenGol": 24,
               "puan": 8
             },
             {
@@ -263,7 +263,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-05T04:39:24.766030+00:00"
+      "guncellendi": "2026-12-05T13:48:58.851171+00:00"
     },
     "ucl": {
       "lig": "ucl",
@@ -779,7 +779,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-05T04:39:24.819817+00:00"
+      "guncellendi": "2026-12-05T13:48:59.005464+00:00"
     },
     "uel": {
       "lig": "uel",
@@ -1295,7 +1295,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-05T04:39:24.960862+00:00"
+      "guncellendi": "2026-12-05T13:48:59.148280+00:00"
     },
     "uclconf": {
       "lig": "uclconf",
@@ -1811,7 +1811,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-05T04:39:25.159209+00:00"
+      "guncellendi": "2026-12-05T13:48:59.306392+00:00"
     }
   }
 }
