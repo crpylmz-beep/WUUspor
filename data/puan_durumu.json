@@ -1,5 +1,5 @@
 {
-  "guncellendi": "2026-12-06T10:58:54.636313+00:00",
+  "guncellendi": "2026-12-06T19:12:18.839096+00:00",
   "turler": {
     "tur1": {
       "lig": "tur1",
@@ -29,12 +29,26 @@
               "logo": null,
               "sira": null,
               "oynanmis": null,
-              "galibiyet": 10,
+              "galibiyet": 11,
               "beraberlik": null,
               "maglubiyet": 2,
-              "atilanGol": 28,
+              "atilanGol": 31,
               "yenenGol": 8,
-              "puan": 31
+              "puan": 34
+            },
+            {
+              "id": "1895",
+              "ad": "Besiktas",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 9,
+              "beraberlik": null,
+              "maglubiyet": 3,
+              "atilanGol": 34,
+              "yenenGol": 17,
+              "puan": 29
             },
             {
               "id": "132335",
@@ -49,20 +63,6 @@
               "atilanGol": 31,
               "yenenGol": 19,
               "puan": 27
-            },
-            {
-              "id": "1895",
-              "ad": "Besiktas",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 8,
-              "beraberlik": null,
-              "maglubiyet": 3,
-              "atilanGol": 28,
-              "yenenGol": 15,
-              "puan": 26
             },
             {
               "id": "436",
@@ -93,6 +93,20 @@
               "puan": 24
             },
             {
+              "id": "995",
+              "ad": "Kocaelispor",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 7,
+              "beraberlik": null,
+              "maglubiyet": 4,
+              "atilanGol": 18,
+              "yenenGol": 13,
+              "puan": 24
+            },
+            {
               "id": "6870",
               "ad": "Kasimpasa",
               "kisaAd": "?",
@@ -104,20 +118,6 @@
               "maglubiyet": 2,
               "atilanGol": 21,
               "yenenGol": 15,
-              "puan": 23
-            },
-            {
-              "id": "995",
-              "ad": "Kocaelispor",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 7,
-              "beraberlik": null,
-              "maglubiyet": 4,
-              "atilanGol": 16,
-              "yenenGol": 11,
               "puan": 23
             },
             {
@@ -157,24 +157,10 @@
               "oynanmis": null,
               "galibiyet": 5,
               "beraberlik": null,
-              "maglubiyet": 7,
-              "atilanGol": 23,
-              "yenenGol": 26,
-              "puan": 16
-            },
-            {
-              "id": "7648",
-              "ad": "Konyaspor",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 4,
-              "beraberlik": null,
               "maglubiyet": 8,
-              "atilanGol": 12,
-              "yenenGol": 19,
-              "puan": 14
+              "atilanGol": 23,
+              "yenenGol": 29,
+              "puan": 16
             },
             {
               "id": "996",
@@ -188,7 +174,7 @@
               "maglubiyet": 7,
               "atilanGol": 14,
               "yenenGol": 24,
-              "puan": 14
+              "puan": 15
             },
             {
               "id": "19267",
@@ -200,8 +186,22 @@
               "galibiyet": 4,
               "beraberlik": null,
               "maglubiyet": 7,
-              "atilanGol": 10,
-              "yenenGol": 21,
+              "atilanGol": 12,
+              "yenenGol": 23,
+              "puan": 15
+            },
+            {
+              "id": "7648",
+              "ad": "Konyaspor",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 4,
+              "beraberlik": null,
+              "maglubiyet": 8,
+              "atilanGol": 12,
+              "yenenGol": 19,
               "puan": 14
             },
             {
@@ -227,9 +227,9 @@
               "oynanmis": null,
               "galibiyet": 3,
               "beraberlik": null,
-              "maglubiyet": 9,
-              "atilanGol": 15,
-              "yenenGol": 29,
+              "maglubiyet": 10,
+              "atilanGol": 17,
+              "yenenGol": 35,
               "puan": 10
             },
             {
@@ -258,12 +258,12 @@
               "maglubiyet": 12,
               "atilanGol": 4,
               "yenenGol": 36,
-              "puan": 3
+              "puan": 4
             }
           ]
         }
       ],
-      "guncellendi": "2026-12-06T10:58:54.506621+00:00"
+      "guncellendi": "2026-12-06T19:12:18.225493+00:00"
     },
     "ucl": {
       "lig": "ucl",
@@ -779,7 +779,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-06T10:58:54.560844+00:00"
+      "guncellendi": "2026-12-06T19:12:18.338662+00:00"
     },
     "uel": {
       "lig": "uel",
@@ -1295,7 +1295,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-06T10:58:54.593352+00:00"
+      "guncellendi": "2026-12-06T19:12:18.596825+00:00"
     },
     "uclconf": {
       "lig": "uclconf",
@@ -1811,7 +1811,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-06T10:58:54.636077+00:00"
+      "guncellendi": "2026-12-06T19:12:18.838978+00:00"
     }
   }
 }
