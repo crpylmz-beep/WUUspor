@@ -1,7 +1,7 @@
 {
   "toplam": 9,
   "canli": 0,
-  "guncellendi": "2026-12-07T23:48:12.314950+00:00",
+  "guncellendi": "2026-12-08T08:44:25.022287+00:00",
   "maclar": [
     {
       "id": "401915289",
@@ -30,7 +30,7 @@
       "dakika": "0'",
       "canli": false,
       "durumKisaDetay": "Scheduled",
-      "guncellendi": "2026-12-07T23:48:12.049768+00:00"
+      "guncellendi": "2026-12-08T08:44:24.921803+00:00"
     },
     {
       "id": "401915290",
@@ -59,7 +59,7 @@
       "dakika": "0'",
       "canli": false,
       "durumKisaDetay": "Scheduled",
-      "guncellendi": "2026-12-07T23:48:12.049748+00:00"
+      "guncellendi": "2026-12-08T08:44:24.921768+00:00"
     },
     {
       "id": "401915372",
@@ -88,7 +88,7 @@
       "dakika": "0'",
       "canli": false,
       "durumKisaDetay": "Scheduled",
-      "guncellendi": "2026-12-07T23:48:12.049764+00:00"
+      "guncellendi": "2026-12-08T08:44:24.921798+00:00"
     },
     {
       "id": "401915288",
@@ -117,7 +117,7 @@
       "dakika": "0'",
       "canli": false,
       "durumKisaDetay": "Scheduled",
-      "guncellendi": "2026-12-07T23:48:12.049771+00:00"
+      "guncellendi": "2026-12-08T08:44:24.921807+00:00"
     },
     {
       "id": "401915286",
@@ -146,7 +146,7 @@
       "dakika": "0'",
       "canli": false,
       "durumKisaDetay": "Scheduled",
-      "guncellendi": "2026-12-07T23:48:12.049773+00:00"
+      "guncellendi": "2026-12-08T08:44:24.921810+00:00"
     },
     {
       "id": "401915285",
@@ -175,7 +175,7 @@
       "dakika": "0'",
       "canli": false,
       "durumKisaDetay": "Scheduled",
-      "guncellendi": "2026-12-07T23:48:12.049776+00:00"
+      "guncellendi": "2026-12-08T08:44:24.921814+00:00"
     },
     {
       "id": "401915284",
@@ -204,7 +204,7 @@
       "dakika": "0'",
       "canli": false,
       "durumKisaDetay": "Scheduled",
-      "guncellendi": "2026-12-07T23:48:12.049778+00:00"
+      "guncellendi": "2026-12-08T08:44:24.921817+00:00"
     },
     {
       "id": "401915371",
@@ -233,7 +233,7 @@
       "dakika": "0'",
       "canli": false,
       "durumKisaDetay": "Scheduled",
-      "guncellendi": "2026-12-07T23:48:12.049780+00:00"
+      "guncellendi": "2026-12-08T08:44:24.921820+00:00"
     },
     {
       "id": "401915287",
@@ -262,7 +262,7 @@
       "dakika": "0'",
       "canli": false,
       "durumKisaDetay": "Scheduled",
-      "guncellendi": "2026-12-07T23:48:12.049786+00:00"
+      "guncellendi": "2026-12-08T08:44:24.921829+00:00"
     }
   ]
 }
