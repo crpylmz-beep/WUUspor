@@ -1,5 +1,5 @@
 {
-  "guncellendi": "2026-12-08T08:44:25.342896+00:00",
+  "guncellendi": "2026-12-08T20:56:52.252412+00:00",
   "turler": {
     "tur1": {
       "lig": "tur1",
@@ -263,7 +263,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-08T08:44:25.111827+00:00"
+      "guncellendi": "2026-12-08T20:56:52.082906+00:00"
     },
     "ucl": {
       "lig": "ucl",
@@ -469,6 +469,20 @@
               "puan": 9
             },
             {
+              "id": "102",
+              "ad": "Villarreal",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 3,
+              "beraberlik": null,
+              "maglubiyet": 3,
+              "atilanGol": 13,
+              "yenenGol": 16,
+              "puan": 9
+            },
+            {
               "id": "132",
               "ad": "Bayern Munich",
               "kisaAd": "?",
@@ -539,6 +553,20 @@
               "puan": 7
             },
             {
+              "id": "510",
+              "ad": "Viking FK",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 2,
+              "beraberlik": null,
+              "maglubiyet": 3,
+              "atilanGol": 12,
+              "yenenGol": 14,
+              "puan": 7
+            },
+            {
               "id": "2980",
               "ad": "Bodo/Glimt",
               "kisaAd": "?",
@@ -595,20 +623,6 @@
               "puan": 6
             },
             {
-              "id": "102",
-              "ad": "Villarreal",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 2,
-              "beraberlik": null,
-              "maglubiyet": 3,
-              "atilanGol": 9,
-              "yenenGol": 14,
-              "puan": 6
-            },
-            {
               "id": "104",
               "ad": "AS Roma",
               "kisaAd": "?",
@@ -634,20 +648,6 @@
               "maglubiyet": 3,
               "atilanGol": 4,
               "yenenGol": 5,
-              "puan": 4
-            },
-            {
-              "id": "510",
-              "ad": "Viking FK",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 1,
-              "beraberlik": null,
-              "maglubiyet": 3,
-              "atilanGol": 9,
-              "yenenGol": 12,
               "puan": 4
             },
             {
@@ -715,9 +715,9 @@
               "oynanmis": null,
               "galibiyet": 1,
               "beraberlik": null,
-              "maglubiyet": 4,
-              "atilanGol": 4,
-              "yenenGol": 12,
+              "maglubiyet": 5,
+              "atilanGol": 6,
+              "yenenGol": 15,
               "puan": 3
             },
             {
@@ -729,9 +729,9 @@
               "oynanmis": null,
               "galibiyet": 1,
               "beraberlik": null,
-              "maglubiyet": 4,
-              "atilanGol": 5,
-              "yenenGol": 14,
+              "maglubiyet": 5,
+              "atilanGol": 7,
+              "yenenGol": 18,
               "puan": 3
             },
             {
@@ -779,7 +779,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-08T08:44:25.162846+00:00"
+      "guncellendi": "2026-12-08T20:56:52.149029+00:00"
     },
     "uel": {
       "lig": "uel",
@@ -1295,7 +1295,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-08T08:44:25.239739+00:00"
+      "guncellendi": "2026-12-08T20:56:52.192821+00:00"
     },
     "uclconf": {
       "lig": "uclconf",
@@ -1811,7 +1811,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-08T08:44:25.342666+00:00"
+      "guncellendi": "2026-12-08T20:56:52.252137+00:00"
     }
   }
 }
