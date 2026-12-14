@@ -1,9 +1,8 @@
 {
   "toplam": 0,
-  "guncellendi": "2026-12-13T14:57:45.763642+00:00",
+  "guncellendi": "2026-12-14T05:34:00.385357+00:00",
   "transferler": [],
   "hatalar": {
-    "Fotomaç Transfer": "HTTP 403",
     "Sporx": "HTTP 404"
   }
 }

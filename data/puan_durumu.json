@@ -1,5 +1,5 @@
 {
-  "guncellendi": "2026-12-13T14:57:30.183767+00:00",
+  "guncellendi": "2026-12-14T05:33:40.591118+00:00",
   "turler": {
     "tur1": {
       "lig": "tur1",
@@ -31,9 +31,9 @@
               "oynanmis": null,
               "galibiyet": 11,
               "beraberlik": null,
-              "maglubiyet": 2,
-              "atilanGol": 31,
-              "yenenGol": 8,
+              "maglubiyet": 3,
+              "atilanGol": 32,
+              "yenenGol": 11,
               "puan": 34
             },
             {
@@ -65,6 +65,20 @@
               "puan": 29
             },
             {
+              "id": "436",
+              "ad": "Fenerbahce",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 8,
+              "beraberlik": null,
+              "maglubiyet": 4,
+              "atilanGol": 39,
+              "yenenGol": 15,
+              "puan": 27
+            },
+            {
               "id": "6870",
               "ad": "Kasimpasa",
               "kisaAd": "?",
@@ -91,20 +105,6 @@
               "atilanGol": 20,
               "yenenGol": 14,
               "puan": 27
-            },
-            {
-              "id": "436",
-              "ad": "Fenerbahce",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 7,
-              "beraberlik": null,
-              "maglubiyet": 4,
-              "atilanGol": 36,
-              "yenenGol": 14,
-              "puan": 24
             },
             {
               "id": "7914",
@@ -141,12 +141,12 @@
               "logo": null,
               "sira": null,
               "oynanmis": null,
-              "galibiyet": 5,
+              "galibiyet": 6,
               "beraberlik": null,
               "maglubiyet": 5,
-              "atilanGol": 24,
-              "yenenGol": 21,
-              "puan": 19
+              "atilanGol": 27,
+              "yenenGol": 22,
+              "puan": 22
             },
             {
               "id": "132334",
@@ -199,9 +199,9 @@
               "oynanmis": null,
               "galibiyet": 4,
               "beraberlik": null,
-              "maglubiyet": 8,
-              "atilanGol": 12,
-              "yenenGol": 19,
+              "maglubiyet": 9,
+              "atilanGol": 13,
+              "yenenGol": 22,
               "puan": 14
             },
             {
@@ -263,7 +263,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-13T14:57:29.973030+00:00"
+      "guncellendi": "2026-12-14T05:33:40.425578+00:00"
     },
     "ucl": {
       "lig": "ucl",
@@ -779,7 +779,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-13T14:57:30.029005+00:00"
+      "guncellendi": "2026-12-14T05:33:40.472110+00:00"
     },
     "uel": {
       "lig": "uel",
@@ -1295,7 +1295,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-13T14:57:30.106062+00:00"
+      "guncellendi": "2026-12-14T05:33:40.544431+00:00"
     },
     "uclconf": {
       "lig": "uclconf",
@@ -1811,7 +1811,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-13T14:57:30.183561+00:00"
+      "guncellendi": "2026-12-14T05:33:40.590935+00:00"
     }
   }
 }
