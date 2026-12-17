@@ -1,5 +1,5 @@
 {
-  "guncellendi": "2026-12-17T18:53:22.598810+00:00",
+  "guncellendi": "2026-12-17T22:42:20.135493+00:00",
   "turler": {
     "tur1": {
       "lig": "tur1",
@@ -263,7 +263,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-17T18:53:22.282375+00:00"
+      "guncellendi": "2026-12-17T22:42:19.748842+00:00"
     },
     "ucl": {
       "lig": "ucl",
@@ -779,7 +779,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-17T18:53:22.408524+00:00"
+      "guncellendi": "2026-12-17T22:42:19.867714+00:00"
     },
     "uel": {
       "lig": "uel",
@@ -1295,7 +1295,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-17T18:53:22.542728+00:00"
+      "guncellendi": "2026-12-17T22:42:20.010953+00:00"
     },
     "uclconf": {
       "lig": "uclconf",
@@ -1311,11 +1311,53 @@
               "logo": null,
               "sira": null,
               "oynanmis": null,
-              "galibiyet": 4,
+              "galibiyet": 5,
               "beraberlik": null,
               "maglubiyet": null,
-              "atilanGol": 12,
+              "atilanGol": 18,
               "yenenGol": 5,
+              "puan": 16
+            },
+            {
+              "id": "126",
+              "ad": "SC Freiburg",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 5,
+              "beraberlik": null,
+              "maglubiyet": 1,
+              "atilanGol": 11,
+              "yenenGol": 7,
+              "puan": 15
+            },
+            {
+              "id": "105",
+              "ad": "Atalanta",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 4,
+              "beraberlik": null,
+              "maglubiyet": 1,
+              "atilanGol": 17,
+              "yenenGol": 7,
+              "puan": 13
+            },
+            {
+              "id": "7672",
+              "ad": "FC Lugano",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 4,
+              "beraberlik": null,
+              "maglubiyet": 1,
+              "atilanGol": 14,
+              "yenenGol": 7,
               "puan": 13
             },
             {
@@ -1327,38 +1369,10 @@
               "oynanmis": null,
               "galibiyet": 4,
               "beraberlik": null,
-              "maglubiyet": null,
+              "maglubiyet": 1,
               "atilanGol": 8,
-              "yenenGol": 1,
+              "yenenGol": 3,
               "puan": 13
-            },
-            {
-              "id": "997",
-              "ad": "Trabzonspor",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 4,
-              "beraberlik": null,
-              "maglubiyet": 1,
-              "atilanGol": 10,
-              "yenenGol": 4,
-              "puan": 12
-            },
-            {
-              "id": "126",
-              "ad": "SC Freiburg",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 4,
-              "beraberlik": null,
-              "maglubiyet": 1,
-              "atilanGol": 8,
-              "yenenGol": 7,
-              "puan": 12
             },
             {
               "id": "331",
@@ -1370,13 +1384,55 @@
               "galibiyet": 3,
               "beraberlik": null,
               "maglubiyet": null,
+              "atilanGol": 12,
+              "yenenGol": 3,
+              "puan": 12
+            },
+            {
+              "id": "997",
+              "ad": "Trabzonspor",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 4,
+              "beraberlik": null,
+              "maglubiyet": 2,
               "atilanGol": 11,
-              "yenenGol": 2,
+              "yenenGol": 6,
+              "puan": 12
+            },
+            {
+              "id": "152",
+              "ad": "FC Twente",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 4,
+              "beraberlik": null,
+              "maglubiyet": 2,
+              "atilanGol": 10,
+              "yenenGol": 5,
+              "puan": 12
+            },
+            {
+              "id": "3101",
+              "ad": "FC Nordsjælland",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 3,
+              "beraberlik": null,
+              "maglubiyet": 1,
+              "atilanGol": 15,
+              "yenenGol": 8,
               "puan": 11
             },
             {
-              "id": "105",
-              "ad": "Atalanta",
+              "id": "909",
+              "ad": "F.C. København",
               "kisaAd": "?",
               "logo": null,
               "sira": null,
@@ -1384,41 +1440,13 @@
               "galibiyet": 3,
               "beraberlik": null,
               "maglubiyet": 1,
-              "atilanGol": 13,
-              "yenenGol": 7,
-              "puan": 10
-            },
-            {
-              "id": "7672",
-              "ad": "FC Lugano",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 3,
-              "beraberlik": null,
-              "maglubiyet": 1,
-              "atilanGol": 12,
-              "yenenGol": 7,
-              "puan": 10
-            },
-            {
-              "id": "8089",
-              "ad": "Universitatea Craiova",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 3,
-              "beraberlik": null,
-              "maglubiyet": 1,
-              "atilanGol": 9,
+              "atilanGol": 11,
               "yenenGol": 6,
-              "puan": 10
+              "puan": 11
             },
             {
-              "id": "620",
-              "ad": "SK Brann",
+              "id": "2290",
+              "ad": "Red Star Belgrade",
               "kisaAd": "?",
               "logo": null,
               "sira": null,
@@ -1426,23 +1454,23 @@
               "galibiyet": 3,
               "beraberlik": null,
               "maglubiyet": 1,
-              "atilanGol": 9,
-              "yenenGol": 7,
-              "puan": 10
+              "atilanGol": 10,
+              "yenenGol": 8,
+              "puan": 11
             },
             {
-              "id": "139",
-              "ad": "Ajax Amsterdam",
+              "id": "3611",
+              "ad": "KAA Gent",
               "kisaAd": "?",
               "logo": null,
               "sira": null,
               "oynanmis": null,
               "galibiyet": 3,
               "beraberlik": null,
-              "maglubiyet": 2,
-              "atilanGol": 13,
+              "maglubiyet": 1,
+              "atilanGol": 7,
               "yenenGol": 5,
-              "puan": 9
+              "puan": 11
             },
             {
               "id": "443",
@@ -1454,13 +1482,27 @@
               "galibiyet": 3,
               "beraberlik": null,
               "maglubiyet": 2,
-              "atilanGol": 12,
-              "yenenGol": 8,
-              "puan": 9
+              "atilanGol": 13,
+              "yenenGol": 9,
+              "puan": 10
             },
             {
-              "id": "152",
-              "ad": "FC Twente",
+              "id": "2994",
+              "ad": "Braga",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 3,
+              "beraberlik": null,
+              "maglubiyet": 2,
+              "atilanGol": 10,
+              "yenenGol": 6,
+              "puan": 10
+            },
+            {
+              "id": "8089",
+              "ad": "Universitatea Craiova",
               "kisaAd": "?",
               "logo": null,
               "sira": null,
@@ -1469,22 +1511,36 @@
               "beraberlik": null,
               "maglubiyet": 2,
               "atilanGol": 9,
-              "yenenGol": 5,
-              "puan": 9
+              "yenenGol": 9,
+              "puan": 10
             },
             {
-              "id": "3101",
-              "ad": "FC Nordsjælland",
+              "id": "620",
+              "ad": "SK Brann",
               "kisaAd": "?",
               "logo": null,
               "sira": null,
               "oynanmis": null,
-              "galibiyet": 2,
+              "galibiyet": 3,
               "beraberlik": null,
-              "maglubiyet": 1,
-              "atilanGol": 10,
+              "maglubiyet": 2,
+              "atilanGol": 9,
+              "yenenGol": 9,
+              "puan": 10
+            },
+            {
+              "id": "139",
+              "ad": "Ajax Amsterdam",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 3,
+              "beraberlik": null,
+              "maglubiyet": 3,
+              "atilanGol": 14,
               "yenenGol": 7,
-              "puan": 8
+              "puan": 9
             },
             {
               "id": "7853",
@@ -1498,91 +1554,7 @@
               "maglubiyet": 1,
               "atilanGol": 6,
               "yenenGol": 3,
-              "puan": 8
-            },
-            {
-              "id": "909",
-              "ad": "F.C. København",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 2,
-              "beraberlik": null,
-              "maglubiyet": 1,
-              "atilanGol": 8,
-              "yenenGol": 6,
-              "puan": 8
-            },
-            {
-              "id": "2290",
-              "ad": "Red Star Belgrade",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 2,
-              "beraberlik": null,
-              "maglubiyet": 1,
-              "atilanGol": 8,
-              "yenenGol": 7,
-              "puan": 8
-            },
-            {
-              "id": "21943",
-              "ad": "Egnatia",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 2,
-              "beraberlik": null,
-              "maglubiyet": 1,
-              "atilanGol": 7,
-              "yenenGol": 6,
-              "puan": 8
-            },
-            {
-              "id": "3611",
-              "ad": "KAA Gent",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 2,
-              "beraberlik": null,
-              "maglubiyet": 1,
-              "atilanGol": 5,
-              "yenenGol": 5,
-              "puan": 8
-            },
-            {
-              "id": "2994",
-              "ad": "Braga",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 2,
-              "beraberlik": null,
-              "maglubiyet": 2,
-              "atilanGol": 6,
-              "yenenGol": 4,
-              "puan": 7
-            },
-            {
-              "id": "20301",
-              "ad": "Mjällby AIF",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 2,
-              "beraberlik": null,
-              "maglubiyet": 2,
-              "atilanGol": 5,
-              "yenenGol": 3,
-              "puan": 7
+              "puan": 9
             },
             {
               "id": "572",
@@ -1596,6 +1568,90 @@
               "maglubiyet": 2,
               "atilanGol": 8,
               "yenenGol": 8,
+              "puan": 8
+            },
+            {
+              "id": "7922",
+              "ad": "Jablonec",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 2,
+              "beraberlik": null,
+              "maglubiyet": 2,
+              "atilanGol": 6,
+              "yenenGol": 6,
+              "puan": 8
+            },
+            {
+              "id": "21943",
+              "ad": "Egnatia",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 2,
+              "beraberlik": null,
+              "maglubiyet": 2,
+              "atilanGol": 9,
+              "yenenGol": 10,
+              "puan": 8
+            },
+            {
+              "id": "10834",
+              "ad": "CSKA Sofia",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 2,
+              "beraberlik": null,
+              "maglubiyet": 3,
+              "atilanGol": 10,
+              "yenenGol": 9,
+              "puan": 7
+            },
+            {
+              "id": "2922",
+              "ad": "Getafe",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 2,
+              "beraberlik": null,
+              "maglubiyet": 3,
+              "atilanGol": 9,
+              "yenenGol": 10,
+              "puan": 7
+            },
+            {
+              "id": "262",
+              "ad": "Heart of Midlothian",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 2,
+              "beraberlik": null,
+              "maglubiyet": 3,
+              "atilanGol": 7,
+              "yenenGol": 9,
+              "puan": 7
+            },
+            {
+              "id": "20301",
+              "ad": "Mjällby AIF",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 2,
+              "beraberlik": null,
+              "maglubiyet": 3,
+              "atilanGol": 5,
+              "yenenGol": 7,
               "puan": 7
             },
             {
@@ -1610,11 +1666,11 @@
               "maglubiyet": 3,
               "atilanGol": 3,
               "yenenGol": 8,
-              "puan": 6
+              "puan": 7
             },
             {
-              "id": "7922",
-              "ad": "Jablonec",
+              "id": "19246",
+              "ad": "Riga FC",
               "kisaAd": "?",
               "logo": null,
               "sira": null,
@@ -1622,9 +1678,9 @@
               "galibiyet": 1,
               "beraberlik": null,
               "maglubiyet": 2,
-              "atilanGol": 5,
-              "yenenGol": 6,
-              "puan": 5
+              "atilanGol": 10,
+              "yenenGol": 11,
+              "puan": 6
             },
             {
               "id": "2528",
@@ -1635,38 +1691,10 @@
               "oynanmis": null,
               "galibiyet": 1,
               "beraberlik": null,
-              "maglubiyet": 2,
+              "maglubiyet": 3,
               "atilanGol": 4,
-              "yenenGol": 10,
+              "yenenGol": 11,
               "puan": 5
-            },
-            {
-              "id": "2922",
-              "ad": "Getafe",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 1,
-              "beraberlik": null,
-              "maglubiyet": 3,
-              "atilanGol": 7,
-              "yenenGol": 9,
-              "puan": 4
-            },
-            {
-              "id": "10834",
-              "ad": "CSKA Sofia",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 1,
-              "beraberlik": null,
-              "maglubiyet": 3,
-              "atilanGol": 6,
-              "yenenGol": 8,
-              "puan": 4
             },
             {
               "id": "20025",
@@ -1677,66 +1705,10 @@
               "oynanmis": null,
               "galibiyet": 1,
               "beraberlik": null,
-              "maglubiyet": 3,
+              "maglubiyet": 4,
               "atilanGol": 3,
-              "yenenGol": 6,
+              "yenenGol": 7,
               "puan": 4
-            },
-            {
-              "id": "262",
-              "ad": "Heart of Midlothian",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 1,
-              "beraberlik": null,
-              "maglubiyet": 3,
-              "atilanGol": 5,
-              "yenenGol": 9,
-              "puan": 4
-            },
-            {
-              "id": "22281",
-              "ad": "Pafos",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 1,
-              "beraberlik": null,
-              "maglubiyet": 3,
-              "atilanGol": 4,
-              "yenenGol": 9,
-              "puan": 4
-            },
-            {
-              "id": "20710",
-              "ad": "Borac Banja Luka",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 1,
-              "beraberlik": null,
-              "maglubiyet": 4,
-              "atilanGol": 5,
-              "yenenGol": 8,
-              "puan": 3
-            },
-            {
-              "id": "3024",
-              "ad": "FC Thun",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 1,
-              "beraberlik": null,
-              "maglubiyet": 4,
-              "atilanGol": 5,
-              "yenenGol": 10,
-              "puan": 3
             },
             {
               "id": "20703",
@@ -1750,25 +1722,11 @@
               "maglubiyet": 4,
               "atilanGol": 5,
               "yenenGol": 11,
-              "puan": 3
+              "puan": 4
             },
             {
-              "id": "19246",
-              "ad": "Riga FC",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": null,
-              "beraberlik": null,
-              "maglubiyet": 2,
-              "atilanGol": 4,
-              "yenenGol": 11,
-              "puan": 3
-            },
-            {
-              "id": "17856",
-              "ad": "Lincoln Red Imps",
+              "id": "22281",
+              "ad": "Pafos",
               "kisaAd": "?",
               "logo": null,
               "sira": null,
@@ -1777,7 +1735,35 @@
               "beraberlik": null,
               "maglubiyet": 4,
               "atilanGol": 4,
-              "yenenGol": 12,
+              "yenenGol": 11,
+              "puan": 4
+            },
+            {
+              "id": "3024",
+              "ad": "FC Thun",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 1,
+              "beraberlik": null,
+              "maglubiyet": 5,
+              "atilanGol": 6,
+              "yenenGol": 14,
+              "puan": 3
+            },
+            {
+              "id": "20710",
+              "ad": "Borac Banja Luka",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 1,
+              "beraberlik": null,
+              "maglubiyet": 5,
+              "atilanGol": 5,
+              "yenenGol": 14,
               "puan": 3
             },
             {
@@ -1789,9 +1775,23 @@
               "oynanmis": null,
               "galibiyet": 1,
               "beraberlik": null,
-              "maglubiyet": 4,
+              "maglubiyet": 5,
               "atilanGol": 4,
-              "yenenGol": 14,
+              "yenenGol": 17,
+              "puan": 3
+            },
+            {
+              "id": "17856",
+              "ad": "Lincoln Red Imps",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 1,
+              "beraberlik": null,
+              "maglubiyet": 5,
+              "atilanGol": 4,
+              "yenenGol": 18,
               "puan": 3
             },
             {
@@ -1803,15 +1803,15 @@
               "oynanmis": null,
               "galibiyet": null,
               "beraberlik": null,
-              "maglubiyet": 4,
-              "atilanGol": 2,
-              "yenenGol": 11,
+              "maglubiyet": 5,
+              "atilanGol": 3,
+              "yenenGol": 16,
               "puan": 1
             }
           ]
         }
       ],
-      "guncellendi": "2026-12-17T18:53:22.598609+00:00"
+      "guncellendi": "2026-12-17T22:42:20.135214+00:00"
     }
   }
 }
