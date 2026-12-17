@@ -1,33 +1,33 @@
 {
   "fotomaç_ana_sayfa": {
-    "sonBasari": "2026-12-17T00:49:57.660685+00:00",
+    "sonBasari": "2026-12-17T06:46:36.093951+00:00",
     "hata": null,
     "durum": "aktif"
   },
   "fotomaç_transfer": {
-    "sonBasari": "2026-12-17T00:49:57.660725+00:00",
+    "sonBasari": "2026-12-17T06:46:36.093960+00:00",
     "hata": null,
     "durum": "aktif"
   },
   "aspor_ana_sayfa": {
-    "sonBasari": "2026-12-17T00:49:57.660734+00:00",
+    "sonBasari": "2026-12-17T06:46:36.093964+00:00",
     "hata": null,
     "durum": "aktif"
   },
   "sporx": {
-    "sonBasari": "2026-12-17T00:49:57.660736+00:00",
+    "sonBasari": "2026-12-17T06:46:36.093966+00:00",
     "hata": "HTTP 404",
     "durum": "boş"
   },
   "sabah_spor": {
-    "sonBasari": "2026-12-17T00:49:57.660739+00:00",
+    "sonBasari": "2026-12-17T06:46:36.093969+00:00",
     "hata": null,
     "durum": "aktif"
   },
   "hürriyet_spor": {
-    "sonBasari": "2026-12-17T00:49:57.660740+00:00",
+    "sonBasari": "2026-12-17T06:46:36.093971+00:00",
     "hata": null,
     "durum": "aktif"
   },
-  "guncellendi": "2026-12-17T00:49:57.660742+00:00"
+  "guncellendi": "2026-12-17T06:46:36.093974+00:00"
 }
