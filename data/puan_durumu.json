@@ -1,5 +1,5 @@
 {
-  "guncellendi": "2026-12-18T14:20:29.101194+00:00",
+  "guncellendi": "2026-12-18T19:11:30.229356+00:00",
   "turler": {
     "tur1": {
       "lig": "tur1",
@@ -37,6 +37,20 @@
               "puan": 34
             },
             {
+              "id": "132335",
+              "ad": "Amed SFK",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 10,
+              "beraberlik": null,
+              "maglubiyet": 3,
+              "atilanGol": 38,
+              "yenenGol": 19,
+              "puan": 33
+            },
+            {
               "id": "1895",
               "ad": "Besiktas",
               "kisaAd": "?",
@@ -51,20 +65,6 @@
               "puan": 32
             },
             {
-              "id": "132335",
-              "ad": "Amed SFK",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 9,
-              "beraberlik": null,
-              "maglubiyet": 3,
-              "atilanGol": 35,
-              "yenenGol": 19,
-              "puan": 30
-            },
-            {
               "id": "436",
               "ad": "Fenerbahce",
               "kisaAd": "?",
@@ -76,7 +76,7 @@
               "maglubiyet": 4,
               "atilanGol": 39,
               "yenenGol": 15,
-              "puan": 27
+              "puan": 28
             },
             {
               "id": "6870",
@@ -90,7 +90,7 @@
               "maglubiyet": 2,
               "atilanGol": 23,
               "yenenGol": 16,
-              "puan": 27
+              "puan": 28
             },
             {
               "id": "995",
@@ -143,9 +143,9 @@
               "oynanmis": null,
               "galibiyet": 6,
               "beraberlik": null,
-              "maglubiyet": 5,
+              "maglubiyet": 6,
               "atilanGol": 27,
-              "yenenGol": 22,
+              "yenenGol": 25,
               "puan": 22
             },
             {
@@ -263,7 +263,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-18T14:20:28.614723+00:00"
+      "guncellendi": "2026-12-18T19:11:29.827710+00:00"
     },
     "ucl": {
       "lig": "ucl",
@@ -779,7 +779,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-18T14:20:28.736249+00:00"
+      "guncellendi": "2026-12-18T19:11:29.965741+00:00"
     },
     "uel": {
       "lig": "uel",
@@ -1295,7 +1295,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-18T14:20:28.890012+00:00"
+      "guncellendi": "2026-12-18T19:11:30.138561+00:00"
     },
     "uclconf": {
       "lig": "uclconf",
@@ -1811,7 +1811,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-18T14:20:29.100993+00:00"
+      "guncellendi": "2026-12-18T19:11:30.229171+00:00"
     }
   }
 }
