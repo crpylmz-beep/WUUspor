@@ -1,7 +1,7 @@
 {
   "toplam": 2,
   "canli": 0,
-  "guncellendi": "2026-12-17T22:42:19.672610+00:00",
+  "guncellendi": "2026-12-18T01:49:47.089768+00:00",
   "maclar": [
     {
       "id": "401888219",
@@ -30,7 +30,7 @@
       "dakika": "0'",
       "canli": false,
       "durumKisaDetay": "Scheduled",
-      "guncellendi": "2026-12-17T22:42:19.442079+00:00"
+      "guncellendi": "2026-12-18T01:49:46.960716+00:00"
     },
     {
       "id": "401888363",
@@ -59,7 +59,7 @@
       "dakika": "0'",
       "canli": false,
       "durumKisaDetay": "Scheduled",
-      "guncellendi": "2026-12-17T22:42:19.442050+00:00"
+      "guncellendi": "2026-12-18T01:49:46.960693+00:00"
     }
   ]
 }
