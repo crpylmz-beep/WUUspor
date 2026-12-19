@@ -1,5 +1,5 @@
 {
-  "guncellendi": "2026-12-19T13:38:44.134672+00:00",
+  "guncellendi": "2026-12-19T17:56:00.285987+00:00",
   "turler": {
     "tur1": {
       "lig": "tur1",
@@ -116,9 +116,9 @@
               "galibiyet": 7,
               "beraberlik": null,
               "maglubiyet": 5,
-              "atilanGol": 30,
-              "yenenGol": 24,
-              "puan": 24
+              "atilanGol": 31,
+              "yenenGol": 25,
+              "puan": 25
             },
             {
               "id": "7656",
@@ -177,6 +177,20 @@
               "puan": 16
             },
             {
+              "id": "19267",
+              "ad": "Erzurum BB",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 4,
+              "beraberlik": null,
+              "maglubiyet": 8,
+              "atilanGol": 13,
+              "yenenGol": 25,
+              "puan": 16
+            },
+            {
               "id": "996",
               "ad": "Genclerbirligi",
               "kisaAd": "?",
@@ -188,20 +202,6 @@
               "maglubiyet": 8,
               "atilanGol": 15,
               "yenenGol": 26,
-              "puan": 15
-            },
-            {
-              "id": "19267",
-              "ad": "Erzurum BB",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 4,
-              "beraberlik": null,
-              "maglubiyet": 8,
-              "atilanGol": 12,
-              "yenenGol": 24,
               "puan": 15
             },
             {
@@ -263,7 +263,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-19T13:38:43.644670+00:00"
+      "guncellendi": "2026-12-19T17:56:00.184688+00:00"
     },
     "ucl": {
       "lig": "ucl",
@@ -779,7 +779,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-19T13:38:43.829459+00:00"
+      "guncellendi": "2026-12-19T17:56:00.214907+00:00"
     },
     "uel": {
       "lig": "uel",
@@ -1295,7 +1295,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-19T13:38:43.953898+00:00"
+      "guncellendi": "2026-12-19T17:56:00.245181+00:00"
     },
     "uclconf": {
       "lig": "uclconf",
@@ -1811,7 +1811,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-19T13:38:44.134383+00:00"
+      "guncellendi": "2026-12-19T17:56:00.285602+00:00"
     }
   }
 }
