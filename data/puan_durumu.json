@@ -1,5 +1,5 @@
 {
-  "guncellendi": "2026-12-20T10:22:00.303088+00:00",
+  "guncellendi": "2026-12-20T15:46:37.413621+00:00",
   "turler": {
     "tur1": {
       "lig": "tur1",
@@ -149,6 +149,20 @@
               "puan": 22
             },
             {
+              "id": "996",
+              "ad": "Genclerbirligi",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 5,
+              "beraberlik": null,
+              "maglubiyet": 8,
+              "atilanGol": 17,
+              "yenenGol": 27,
+              "puan": 18
+            },
+            {
               "id": "7648",
               "ad": "Konyaspor",
               "kisaAd": "?",
@@ -171,9 +185,9 @@
               "oynanmis": null,
               "galibiyet": 5,
               "beraberlik": null,
-              "maglubiyet": 9,
-              "atilanGol": 23,
-              "yenenGol": 33,
+              "maglubiyet": 10,
+              "atilanGol": 24,
+              "yenenGol": 35,
               "puan": 16
             },
             {
@@ -189,20 +203,6 @@
               "atilanGol": 13,
               "yenenGol": 25,
               "puan": 16
-            },
-            {
-              "id": "996",
-              "ad": "Genclerbirligi",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 4,
-              "beraberlik": null,
-              "maglubiyet": 8,
-              "atilanGol": 15,
-              "yenenGol": 26,
-              "puan": 15
             },
             {
               "id": "9078",
@@ -228,9 +228,9 @@
               "galibiyet": 4,
               "beraberlik": null,
               "maglubiyet": 10,
-              "atilanGol": 19,
-              "yenenGol": 36,
-              "puan": 13
+              "atilanGol": 20,
+              "yenenGol": 37,
+              "puan": 14
             },
             {
               "id": "20070",
@@ -242,9 +242,9 @@
               "galibiyet": 2,
               "beraberlik": null,
               "maglubiyet": 11,
-              "atilanGol": 11,
-              "yenenGol": 27,
-              "puan": 8
+              "atilanGol": 12,
+              "yenenGol": 28,
+              "puan": 9
             },
             {
               "id": "20729",
@@ -263,7 +263,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-20T10:22:00.149520+00:00"
+      "guncellendi": "2026-12-20T15:46:37.203175+00:00"
     },
     "ucl": {
       "lig": "ucl",
@@ -779,7 +779,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-20T10:22:00.225283+00:00"
+      "guncellendi": "2026-12-20T15:46:37.266923+00:00"
     },
     "uel": {
       "lig": "uel",
@@ -1295,7 +1295,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-20T10:22:00.262563+00:00"
+      "guncellendi": "2026-12-20T15:46:37.356712+00:00"
     },
     "uclconf": {
       "lig": "uclconf",
@@ -1811,7 +1811,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-20T10:22:00.302861+00:00"
+      "guncellendi": "2026-12-20T15:46:37.413286+00:00"
     }
   }
 }
