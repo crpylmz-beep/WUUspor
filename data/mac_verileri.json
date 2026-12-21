@@ -1,7 +1,7 @@
 {
   "toplam": 1,
   "canli": 0,
-  "guncellendi": "2026-12-21T01:56:12.859319+00:00",
+  "guncellendi": "2026-12-21T08:43:00.332755+00:00",
   "maclar": [
     {
       "id": "401888220",
@@ -30,7 +30,7 @@
       "dakika": "0'",
       "canli": false,
       "durumKisaDetay": "Scheduled",
-      "guncellendi": "2026-12-21T01:56:12.425445+00:00"
+      "guncellendi": "2026-12-21T08:43:00.185096+00:00"
     }
   ]
 }
