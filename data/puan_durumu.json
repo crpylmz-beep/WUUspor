@@ -1,5 +1,5 @@
 {
-  "guncellendi": "2026-12-21T18:16:30.818210+00:00",
+  "guncellendi": "2026-12-22T00:49:59.700856+00:00",
   "turler": {
     "tur1": {
       "lig": "tur1",
@@ -45,9 +45,9 @@
               "oynanmis": null,
               "galibiyet": 11,
               "beraberlik": null,
-              "maglubiyet": 3,
+              "maglubiyet": 4,
               "atilanGol": 32,
-              "yenenGol": 11,
+              "yenenGol": 12,
               "puan": 34
             },
             {
@@ -63,6 +63,20 @@
               "atilanGol": 38,
               "yenenGol": 19,
               "puan": 33
+            },
+            {
+              "id": "995",
+              "ad": "Kocaelispor",
+              "kisaAd": "?",
+              "logo": null,
+              "sira": null,
+              "oynanmis": null,
+              "galibiyet": 9,
+              "beraberlik": null,
+              "maglubiyet": 4,
+              "atilanGol": 21,
+              "yenenGol": 14,
+              "puan": 30
             },
             {
               "id": "436",
@@ -91,20 +105,6 @@
               "atilanGol": 23,
               "yenenGol": 16,
               "puan": 28
-            },
-            {
-              "id": "995",
-              "ad": "Kocaelispor",
-              "kisaAd": "?",
-              "logo": null,
-              "sira": null,
-              "oynanmis": null,
-              "galibiyet": 8,
-              "beraberlik": null,
-              "maglubiyet": 4,
-              "atilanGol": 20,
-              "yenenGol": 14,
-              "puan": 27
             },
             {
               "id": "7914",
@@ -263,7 +263,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-21T18:16:30.576677+00:00"
+      "guncellendi": "2026-12-22T00:49:59.251503+00:00"
     },
     "ucl": {
       "lig": "ucl",
@@ -779,7 +779,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-21T18:16:30.632274+00:00"
+      "guncellendi": "2026-12-22T00:49:59.344193+00:00"
     },
     "uel": {
       "lig": "uel",
@@ -1295,7 +1295,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-21T18:16:30.760998+00:00"
+      "guncellendi": "2026-12-22T00:49:59.531804+00:00"
     },
     "uclconf": {
       "lig": "uclconf",
@@ -1811,7 +1811,7 @@
           ]
         }
       ],
-      "guncellendi": "2026-12-21T18:16:30.818027+00:00"
+      "guncellendi": "2026-12-22T00:49:59.700684+00:00"
     }
   }
 }
